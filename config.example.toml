@@ -1,0 +1,16 @@
+# Example configuration file for VCF QC Analysis
+# Values here will be used as defaults, but can be overridden by command-line arguments
+
+# Minimum depth (DP) threshold for genotype quality filtering
+min_dp = 10
+
+# Minimum genotype quality (GQ) threshold
+min_gq = 20
+
+# High depth threshold (used for HiDepth flag)
+high_dp = 500
+
+# Maximum missing rate threshold (for both CallBad and RecommendedDrop calculation)
+# CallRate threshold for RecommendedDrop is calculated as: (1 - max_missing_rate)
+# Default: 0.2 (yields CallRate threshold of 0.8)
+max_missing_rate = 0.2

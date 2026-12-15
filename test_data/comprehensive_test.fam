@@ -1,0 +1,12 @@
+FATHER1	FAM001	FATHER1	0	0	0	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+MOTHER1	FAM001	MOTHER1	0	0	1	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+CHILD1	FAM001	CHILD1	FATHER1	MOTHER1	0	2	1	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+FATHER2	FAM002	FATHER2	0	0	0	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+MOTHER2	FAM002	MOTHER2	0	0	1	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+CHILD2	FAM002	CHILD2	FATHER2	MOTHER2	1	2	1	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+MOTHER3	FAM003	MOTHER3	0	0	1	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+CHILD3	FAM003	CHILD3	0	MOTHER3	0	2	1	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+UNREL1	FAM004	UNREL1	0	0	0	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+UNREL2	FAM005	UNREL2	0	0	1	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+UNREL3	FAM006	UNREL3	0	0	0	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
+UNREL4	FAM007	UNREL4	0	0	1	1	0	65	1	TestSubset	TestSubgroup	Unknown	TestCenter	0
